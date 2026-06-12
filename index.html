@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>算数アタック！ポータル ｜ 3年生</title>
 <link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;700&family=M+PLUS+Rounded+1c:wght@400;700;900&display=swap" rel="stylesheet">
+<title>算数アタック！ポータル ｜ 3年生</title>
 <style>
   :root {
-    --bg: #f0fff4;
-    --primary: #27ae60;
+    --bg: #fffdf0;
+    --primary: #e8b800;
     --secondary: #4caf50;
     --dark: #2d2d2d;
     --card-shadow: 0 6px 20px rgba(0,0,0,0.12);
@@ -25,7 +24,7 @@
 
   /* ===== HEADER ===== */
   header {
-    background: linear-gradient(135deg, #27ae60 0%, #4caf50 100%);
+    background: linear-gradient(135deg, #e8b800 0%, #ffd166 50%, #ffe9a8 100%);
     padding: 2rem 1rem 3rem;
     text-align: center;
     position: relative;
@@ -236,11 +235,33 @@
     .card-emoji { font-size: 2.2rem; }
     .card-title { font-size: 0.88rem; }
   }
+
+  .back-btn {
+    position: absolute;
+    top: 1rem; left: 1rem;
+    background: rgba(255,255,255,0.25);
+    color: white;
+    font-weight: 900;
+    font-size: 0.78rem;
+    padding: 0.5em 1em;
+    border-radius: 100px;
+    text-decoration: none;
+    z-index: 2;
+    backdrop-filter: blur(4px);
+    border: 2px solid rgba(255,255,255,0.4);
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+  .back-btn:hover {
+    background: rgba(255,255,255,0.4);
+    transform: translateY(-2px);
+  }
 </style>
 </head>
 <body>
 
 <header>
+  <a href="https://kou-no1.github.io/math-portal/" class="back-btn">← 学年選択にもどる</a>
+
   <div class="header-deco">✖️</div>
   <div class="header-deco">➗</div>
   <div class="header-deco">📏</div>
@@ -253,7 +274,7 @@
 
   <div class="wave">
     <svg viewBox="0 0 1200 50" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="height:50px;width:100%">
-      <path d="M0,30 C200,60 400,0 600,30 C800,60 1000,0 1200,30 L1200,50 L0,50 Z" fill="#f0fff4"/>
+      <path d="M0,30 C200,60 400,0 600,30 C800,60 1000,0 1200,30 L1200,50 L0,50 Z" fill="#fffdf0"></path>
     </svg>
   </div>
 </header>
@@ -263,49 +284,49 @@
 
   <div class="grid">
 
-    <a class="card" href="01kuku.html" style="--card-color:#27ae60">
+    <a class="card" href="https://kou-no1.github.io/math-portal-03/01kuku.html" style="--card-color:#27ae60">
       <div class="card-emoji">✖️</div>
       <div class="card-num">01</div>
       <div class="card-title">かけ算（九九）</div>
       <div class="card-desc">九九の練習・かけ算の意味</div>
     </a>
 
-    <a class="card" href="02jikoku.html" style="--card-color:#16a34a">
+    <a class="card" href="https://kou-no1.github.io/math-portal-03/02jikoku.html" style="--card-color:#16a34a">
       <div class="card-emoji">🕐</div>
       <div class="card-num">02</div>
       <div class="card-title">時こくと時間のもとめ方</div>
       <div class="card-desc">時刻・時間の求め方</div>
     </a>
 
-    <a class="card" href="03warizan.html" style="--card-color:#059669">
+    <a class="card" href="https://kou-no1.github.io/math-portal-03/03warizan.html" style="--card-color:#059669">
       <div class="card-emoji">➗</div>
       <div class="card-num">03</div>
       <div class="card-title">わり算</div>
       <div class="card-desc">等分・包含除・余りのあるわり算</div>
     </a>
 
-    <a class="card" href="04tashizan.html" style="--card-color:#0d9488">
+    <a class="card" href="https://kou-no1.github.io/math-portal-03/04tashizan.html" style="--card-color:#0d9488">
       <div class="card-emoji">➕</div>
       <div class="card-num">04</div>
       <div class="card-title">たし算とひき算の筆算</div>
       <div class="card-desc">くり上がり・くり下がりの筆算</div>
     </a>
 
-    <a class="card" href="05nagasa.html" style="--card-color:#2563eb">
+    <a class="card" href="https://kou-no1.github.io/math-portal-03/05nagasa.html" style="--card-color:#2563eb">
       <div class="card-emoji">📏</div>
       <div class="card-num">05</div>
       <div class="card-title">長いものの長さのはかり方と表し方</div>
       <div class="card-desc">mm・cm・m・km の換算</div>
     </a>
 
-    <a class="card" href="06bougurahu.html" style="--card-color:#7c3aed">
+    <a class="card" href="https://kou-no1.github.io/math-portal-03/06bougurahu.html" style="--card-color:#7c3aed">
       <div class="card-emoji">📊</div>
       <div class="card-num">06</div>
       <div class="card-title">ぼうグラフと表</div>
       <div class="card-desc">棒グラフの読み方・かき方</div>
     </a>
 
-    <a class="card" href="07anzan.html" style="--card-color:#db2777">
+    <a class="card" href="https://kou-no1.github.io/math-portal-03/07anzan.html" style="--card-color:#db2777">
       <div class="card-emoji">🧮</div>
       <div class="card-num">07</div>
       <div class="card-title">暗算</div>
@@ -317,5 +338,6 @@
 
 <footer>本庄市教育委員会 ✦ 算数アタック問題ポータル</footer>
 
-</body>
-</html>
+
+
+</body></html>
